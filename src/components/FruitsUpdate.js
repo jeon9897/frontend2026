@@ -18,7 +18,8 @@ function FruitsUpdate() {
 
   //2. 백엔드 서버측으로 넘길 데이터를 통신해서 성공, 실패여부를 출력합니다.
   useEffect(()=>{
-    axios.get(`http://localhost:9070/fruits/${num}`)
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits/${num}`)
+    // axios.get(`http://localhost:9070/fruits/${num}`)
     .then(res=>{ //성공이면
       console.log('서버 응답 값 : ', res.data);
       setForm(res.data);
