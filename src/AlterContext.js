@@ -15,7 +15,8 @@ export function AlterProvider({children}) {
 
   //비동기 방식으로 백엔드에 접근하여 각 데이터 개수를 가져옵니다.
   useEffect(()=>{
-    axios.get(`http://localhost:9070/goods`) //주소로 요청
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/goods`) //주소로 요청
+    // axios.get(`http://localhost:9070/goods`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setGoodsCount(res.data.length))
     .catch((err) => {
@@ -25,7 +26,8 @@ export function AlterProvider({children}) {
     });
 
     //bookstore자료 조회하기
-    axios.get(`http://localhost:9070/bookstore`) //주소로 요청
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore`) //주소로 요청
+    //axios.get(`http://localhost:9070/bookstore`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setBooksCount(res.data.length))
     .catch((err) => {
@@ -35,7 +37,8 @@ export function AlterProvider({children}) {
     });
 
     // fruits자료 조회하기
-    axios.get(`http://localhost:9070/fruits`) //주소로 요청
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits`) //주소로 요청
+    //axios.get(`http://localhost:9070/fruits`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setFruitsCount(res.data.length))
     .catch((err) => {
@@ -45,7 +48,8 @@ export function AlterProvider({children}) {
     });
 
     // login2자료 조회하기
-    axios.get(`http://localhost:9070/login2`) //주소로 요청
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/login2`) //주소로 요청
+    //axios.get(`http://localhost:9070/login2`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setLogin2Count(res.data.length))
     .catch((err) => {
@@ -55,7 +59,8 @@ export function AlterProvider({children}) {
     });
 
     // question자료 조회하기
-    axios.get(`http://localhost:9070/question`) //주소로 요청
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app`) //주소로 요청
+    //axios.get(`http://localhost:9070/question`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setQuestionCount(res.data.length))
     .catch((err) => {
