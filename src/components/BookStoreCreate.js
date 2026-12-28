@@ -30,7 +30,8 @@ function BookStoreCreate() {
   //3. 사용자가 '신규상품등록'버튼을 클릭시 실행되는 함수
   const handleSubmit=(e)=>{
     e.preventDefault(); //새로고침 방지
-    axios.post('http://localhost:9070/bookstore', form)
+    axios.post('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore', form)
+    // axios.post('http://localhost:9070/bookstore', form)
     .then(()=>{ //연결 성공시 실행할 내용.
       alert('상품이 등록 완료되었습니다.');
       navigate('/bookstore'); //해당 페이지로 이동하기
