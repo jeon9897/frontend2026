@@ -47,7 +47,8 @@ function Join() {
     //위 유효성 검사 3가지가 모두 통과되면
     //백엔드 서버에 username, password를 넘긴다.
     try{
-      await axios.post('http://localhost:9070/register',{
+      await axios.post('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/register',{
+      //await axios.post('http://localhost:9070/register',{
         username:form.username,
         password:form.password
       });

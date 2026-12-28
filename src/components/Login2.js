@@ -18,7 +18,8 @@ function Login2() {
   //데이터 조회
   const loadData=()=>{
     axios
-    .get('http://localhost:9070/register2')
+    .get('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/register2')
+    //.get('http://localhost:9070/register2')
     .then(
       res=>{
         setData(res.data);
