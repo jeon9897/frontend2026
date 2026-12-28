@@ -1,0 +1,244 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+:root{
+  --gray:#222;
+  --gray1:#333;
+  --gray2:#ccc;
+  --white:#fff;
+  --blue:#00f;
+  --blue01:#0a90fd;
+  --green:rgb(15, 165, 30);
+  --red01:#e53541;
+  --red02:#ff4949;
+  --dark_yellow:#a88100;
+  --dark_yellow1:#b36703;
+}
+
+*{margin:0;padding:0px;}
+ol, ul, li{list-style:none;}
+body{
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size:14px;
+  color:var(--gray1);
+}
+a{
+  color:var(--gray1);
+  text-decoration: none;
+  font-size:16px;
+}
+a:hover{text-decoration: underline;}
+button{border:none;}
+header{padding:10px 0px 10px 0px;}
+header h1{
+  font-size:24px;
+  text-indent:30px;
+  padding:10px 0px;
+}
+
+nav{
+  background:var(--blue);
+  line-height:50px;
+  padding-left:10px;
+}
+nav ul{
+  display:flex;
+  width:900px;
+  justify-content: space-around;
+}
+nav a{color:var(--white);}
+
+/* 메인 공통 서식 */
+main{padding:14px;}
+main h2{color:var(--red);line-height:60px;}
+main ol li{line-height:30px;}
+
+/* form 서식 */
+form{
+  border:5px solid var(--dark_yellow);
+  width:350px;
+  padding:10px;
+  line-height:40px;
+}
+form label{
+  display:inline-block;
+  font-weight:bold;
+  width:90px;
+}
+form input{
+  width:65%;
+  line-height:26px;
+  border:1px solid var(--gray2);
+}
+form select{
+  width:65%;
+  height:30px;
+}
+.form_btn{
+  padding:20px 30px 5px 15px;
+  text-align:right;
+}
+
+.description{
+  width:600px;
+  text-align:left;
+  padding:60px 0px;
+}
+.description dl{line-height:28px;}
+.description dt{
+  font-weight:bold;
+  font-size:18px;
+}
+/* backend에서 가져온 데이터 출력 서식 */
+table{
+  width:760px;
+  border-collapse:collapse;
+  border:1px solid var(--gray2);
+}
+table caption{display:none;}
+th{
+  background:var(--gray1);
+  border:1px solid var(--gray2);
+  color:#fff;
+  font-weight:normal;
+}
+th, td{
+  border:1px solid var(--gray2);
+  line-height:40px;text-align:center;
+}
+.data_list th:first-child{width:8%;}
+.data_list th:nth-child(2){width:20%;}
+.data_list th:nth-child(3){width:20%;}
+.data_list th:nth-child(4){width:22%;}
+
+.table_bottom{
+  width:760px;
+  padding:5px 0px;
+  text-align:right;
+}
+
+.qna_table{width:1000px;}
+.qna_table tr td:nth-child(5){
+  padding-left:10px;
+  text-align:left;
+}
+.qna_table thead tr th:first-child{width:60px;}
+.qna_table thead tr th:nth-child(2){width:100px;}
+.qna_table thead tr th:nth-child(3){width:140px;}
+.qna_table thead tr th:nth-child(4){width:180px;}
+.qna_table thead tr th:nth-child(5){
+  width:420px;
+}
+.qna_table thead tr th:last-child{width:100px;}
+
+.qna_table p{
+  width:380px;
+  overflow:hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position:relative;
+}
+
+/* 아이콘 서식 */ 
+.icon_new{
+  width:17px;
+  /* position:absolute;
+  right:0px;top:3px; */
+}
+
+
+/* 로그인 폼 서식 */
+.login-container {
+  width:390px;
+  text-align: center;
+  margin:0 auto;
+}
+.title2{text-align:center;}
+.login-container label{
+  display:none;
+}
+.input-box {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 240px;
+  border: 1px solid var(--gray2);
+}
+/* 버튼 그룹서식 */
+.btn_group{
+  width:760px;
+  padding:10px 0px;
+}
+/* 버튼 개별서식 */
+.btn{
+  border:none;
+  background:var(--btn_color);
+  padding:4px 22px;
+  color:var(--white);
+  font-size:14px;
+}
+.btn-outline{
+  color:var(--gray1) !important;
+  border:1px solid var(--gray1);
+  font-size:14px;
+  padding:6px 80px;
+  border-radius:50px;
+}
+.join_btn{
+  width:260px;height:40px;
+  background-color:var(--dark_yellow1) ;
+  color:var(--white);
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.login_btn {
+  width:260px;height:40px;
+  background-color:var(--dark_yellow) ;
+  color:var(--white);
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.login_btn2 {
+  width:260px;height:40px;
+  background-color:var(--blue01) ;
+  color:var(--white);
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.insert_btn{
+  margin:5px;
+  background:var(--dark_yellow1);
+}
+.logout_btn{background:var(--gray1);}
+.write_btn{background:var(--dark_yellow1);}
+.update_btn{background:var(--blue01);}
+.del_btn{background:var(--red02);}
+
+.btn-group{padding-top:16px}
+.btn-group a{
+  margin:0px 10px;
+  font-size:0.9rem;
+}
+.sns_login img{
+  width:260px;height:56px;
+}
+
+.search_box{
+  width:400px;
+  padding:14px 0px;
+  margin-left:180px;
+  text-align:center;
+}
+
+/* 푸터서식 */
+footer {background:var(--gray);}
+footer address{
+  line-height:40px;
+  text-align:center;
+  font-style:normal;
+  color:var(--white);
+}
