@@ -65,7 +65,7 @@ function BookStore() {
   //2. 데이터를 비동기로 받아서 출력합니다.
   const loadData=()=>{
     axios//비동기 호출
-    .get('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore') //해당 주소로 요청한 json데이터 파일 db에서 가져옵니다.
+    .get('https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/bookstore') //해당 주소로 요청한 json데이터 파일 db에서 가져옵니다.
     // .get('http://localhost:9070/bookstore') //해당 주소로 요청한 json데이터 파일 db에서 가져옵니다.
     .then(res=>{ //성공시 내용 작성
       setData(res.data); //데이터 저장
@@ -85,7 +85,7 @@ function BookStore() {
   const deleteData=(code)=>{
     if(window.confirm('정말로 삭제하시겠습니까?')){
       axios
-      .delete(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore/${code}`)
+      .delete(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/bookstore/${code}`)
       .then(()=>{
         alert('해당 데이터가 삭제되었습니다.');
         loadData(); //삭제후 다시 데이터 목록을 갱신합니다.

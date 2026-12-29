@@ -17,7 +17,7 @@ function Login2() {
   //가입자수 조회 (전용 count API)
   const loadData=()=>{
     axios
-    .get('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/api/users2/count')
+    .get('https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/api/users2/count')
     //.get('http://localhost:9070/api/users2/count')
     .then(
       res=>{
@@ -44,7 +44,7 @@ function Login2() {
   const handleSubmit= async e =>{
     e.preventDefault(); //새로고침 방지
     try{
-      const res = await axios.post('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/login2', form);
+      const res = await axios.post('https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/login2', form);
       //const res = await axios.post('http://localhost:9070/login2', form);
 
       //사용자 인증이 끝나면 '토큰'을 발급합니다.

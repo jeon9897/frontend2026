@@ -27,7 +27,7 @@ const FruitsCreate=()=> {
     e.preventDefault();//새로고침 방지
 
     //택배를 포장하여 편의점에 맡긴다.
-    axios.post('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits', form) //서버측에 form데이터 전송
+    axios.post('https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/fruits', form) //서버측에 form데이터 전송
     //axios.post('http://localhost/fruits', form) //서버측에 form데이터 전송
     //전송 성공시 실행할 내용
     .then(()=>{

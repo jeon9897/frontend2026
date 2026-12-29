@@ -15,7 +15,7 @@ export function AlterProvider({children}) {
 
   //비동기 방식으로 백엔드에 접근하여 각 데이터 개수를 가져옵니다.
   useEffect(()=>{
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/goods`) //주소로 요청
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/goods`) //주소로 요청
     // axios.get(`http://localhost:9070/goods`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setGoodsCount(res.data.length))
@@ -26,7 +26,7 @@ export function AlterProvider({children}) {
     });
 
     //bookstore자료 조회하기
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore`) //주소로 요청
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/bookstore`) //주소로 요청
     //axios.get(`http://localhost:9070/bookstore`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setBooksCount(res.data.length))
@@ -37,7 +37,7 @@ export function AlterProvider({children}) {
     });
 
     // fruits자료 조회하기
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits`) //주소로 요청
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/fruits`) //주소로 요청
     //axios.get(`http://localhost:9070/fruits`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setFruitsCount(res.data.length))
@@ -48,7 +48,7 @@ export function AlterProvider({children}) {
     });
 
     // login2(users2) 가입자수 조회하기
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/api/users2/count`) //주소로 요청
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/api/users2/count`) //주소로 요청
     //axios.get(`http://localhost:9070/api/users2/count`) //주소로 요청
     .then( //성공시 가입자수(count)만 가져옴
       res=>setLogin2Count(res.data.count))
@@ -59,7 +59,7 @@ export function AlterProvider({children}) {
     });
 
     // question자료 조회하기
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/api/question`) //주소로 요청
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/api/question`) //주소로 요청
     //axios.get(`http://localhost:9070/api/question`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setQuestionCount(res.data.length))

@@ -23,7 +23,7 @@ function BookStoreUpdate() {
 
   //3. 비동기방식으로 해당 코드에 맞는 데이터를 조회하여 가져와서 변수에 각각 대입 출력하기
   useEffect(()=>{
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore/${code}`)
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/bookstore/${code}`)
     //axios.get(`http://localhost:9070/bookstore/${code}`)
     //연결 성공시
     .then(res=>{
@@ -49,7 +49,7 @@ function BookStoreUpdate() {
     e.preventDefault();
 
     //2. 비동기 방식으로 업데이트할 내용을 백엔드에 전송
-    axios.put(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/bookstore/update/${code}`, {
+    axios.put(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/bookstore/update/${code}`, {
     // axios.put(`http://localhost:9070/bookstore/update/${code}`, {
       name:form.name,//1. 서점명
       area1:form.area1, //2. 지역1

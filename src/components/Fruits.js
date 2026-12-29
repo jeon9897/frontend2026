@@ -17,7 +17,7 @@ function Fruits() {
     axios
     //DB에서 json데이터를 불러온다.
     // .get('http://localhost:9070/fruits')
-    .get('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits')
+    .get('https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/fruits')
     //성공시 데이터를 변수에 저장
     .then(
       res=>{
@@ -40,7 +40,7 @@ function Fruits() {
     if(window.confirm('정말 삭제하시겠습니까?')){
       axios
       //.delete(`http://localhost:9070/fruits/${num}`)
-      .delete(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits/${num}`)
+      .delete(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/fruits/${num}`)
       .then(()=>{
         alert('삭제가 완료 되었습니다.');
         loadData(); //데이터 삭제 후 목록을 다시 갱신해야 한다.

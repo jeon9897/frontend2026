@@ -18,7 +18,7 @@ function FruitsUpdate() {
 
   //2. 백엔드 서버측으로 넘길 데이터를 통신해서 성공, 실패여부를 출력합니다.
   useEffect(()=>{
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits/${num}`)
+    axios.get(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/fruits/${num}`)
     // axios.get(`http://localhost:9070/fruits/${num}`)
     .then(res=>{ //성공이면
       console.log('서버 응답 값 : ', res.data);
@@ -38,7 +38,7 @@ function FruitsUpdate() {
   //3. 수정하기 버튼 클릭시 해당 내용 전송을 위한 함수
   const handleSubmit=(e)=>{
     e.preventDefault();
-    axios.put(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits/${num}`, {
+    axios.put(`https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/fruits/${num}`, {
     //axios.put(`http://localhost:9070/fruits/${num}`, {
       name:form.name, //과일명
       price:form.price, //가격

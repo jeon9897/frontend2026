@@ -26,7 +26,7 @@ function GoodsCreate() {
 
     //비동기함수로 backend에 자료를 넘겨서 답장을 받습니다.
     //axios.post('http://localhost:9070/goods', form)
-    axios.post('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/goods', form)
+    axios.post('https://port-0-backend-mbiobnhr0088e901.sel4.cloudtype.app/goods', form)
     .then(()=>{ //통신이 성공적으로 이루어지면
       alert('상품 등록이 완료되었습니다.');
       navigate('/goods'); //상품목록 페이지로 이동하기.
