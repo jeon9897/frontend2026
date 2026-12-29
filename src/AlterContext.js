@@ -47,11 +47,11 @@ export function AlterProvider({children}) {
       setFruitsCount(0);
     });
 
-    // login2자료 조회하기
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/login2`) //주소로 요청
-    //axios.get(`http://localhost:9070/login2`) //주소로 요청
-    .then( //성공시 자료개수만 가져옴
-      res=>setLogin2Count(res.data.length))
+    // login2(users2) 가입자수 조회하기
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/api/users2/count`) //주소로 요청
+    //axios.get(`http://localhost:9070/api/users2/count`) //주소로 요청
+    .then( //성공시 가입자수(count)만 가져옴
+      res=>setLogin2Count(res.data.count))
     .catch((err) => {
       if (axios.isCancel(err)) return;
       console.error("가입자수 조회 실패:", err);
@@ -68,7 +68,6 @@ export function AlterProvider({children}) {
       console.error("문의개수 조회 실패:", err);
       setQuestionCount(0);
     });
-
 
   },[]); //데이터베이스 가져오기는 한번만 실행함.
 

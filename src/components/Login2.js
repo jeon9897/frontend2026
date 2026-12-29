@@ -5,7 +5,6 @@ import { AlterContext } from '../AlterContext';
 
 function Login2() {
   //1. 상태변수 선언
-  const [data, setData] = useState([]);
   const [form, setForm] = useState({
     username:'', //아이디를 저장하기 위한 변수
     password:'' //패스워드를 저장하기 위한 변수
@@ -15,15 +14,14 @@ function Login2() {
   const navigate = useNavigate();
   const [error, setError] = useState(''); //에러 변수
 
-  //데이터 조회
+  //가입자수 조회 (전용 count API)
   const loadData=()=>{
     axios
-    .get('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/register2')
-    //.get('http://localhost:9070/register2')
+    .get('https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/api/users2/count')
+    //.get('http://localhost:9070/api/users2/count')
     .then(
       res=>{
-        setData(res.data);
-        setLogin2Count(res.data.length);
+        setLogin2Count(res.data.count);
       }
     )
     //실패시 에러 출력

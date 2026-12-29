@@ -56,11 +56,11 @@ function QuestionList() {
   const formatDate=(date)=>{
     const d = new Date(date);
 
-    return d.toLocaleDateString('Ko-KR'); //국내(한국)를 기준으로 날짜를 표시해줌.
+    return d.toLocaleDateString('ko-KR'); //국내(한국)를 기준으로 날짜를 표시해줌.
   }
 
   //5. 오늘 날짜인 경우에만 'new'아이콘 나오게 하기
-  const today = new Date().toLocaleDateString('Ko-KR');
+  const today = new Date().toLocaleDateString('ko-KR');
   // 로컬 시간대 기준이면 아래 헬퍼 사용
 
 

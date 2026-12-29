@@ -114,11 +114,11 @@ function BookStoreCreate() {
           </select>
         </div>
         <div>
-          <label htmlFor="">상품개수 :</label>
+          <label htmlFor="book_cnt">상품개수 :</label>
           <input type="number" id="book_cnt"  name="book_cnt"
             value={form.book_cnt}
             onChange={handleChange}
-            requried
+            required
           />
         </div>
         <div>

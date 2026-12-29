@@ -44,6 +44,7 @@ function GoodsCreate() {
           <input type="text"  name="g_code" 
             value={form.g_code}
             onChange={handleChange}
+            required
           />
         </p>
         <p>
@@ -51,6 +52,7 @@ function GoodsCreate() {
           <input type="text" name="g_name" 
             value={form.g_name}
             onChange={handleChange}
+            required
           />
         </p>
         <p>
@@ -58,6 +60,7 @@ function GoodsCreate() {
         <input type="number" name="g_cost" 
           value={form.g_cost}
           onChange={handleChange}
+          required
         />
         </p>
 

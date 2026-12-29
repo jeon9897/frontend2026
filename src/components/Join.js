@@ -26,7 +26,7 @@ function Join() {
   }
 
   //3. '가입하기' 버튼 클릭시 유효성 검사를 하여 모든 내용을 서버로 전송하게 하기
-  const handleSumit = async e =>{
+  const handleSubmit = async e =>{
     e.preventDefault(); //새로고침 방지
 
     //유효성검사
@@ -69,7 +69,7 @@ function Join() {
   return (
     <section className="login-container">
       <h2>회원가입</h2>
-      <form onSubmit={handleSumit}>
+      <form onSubmit={handleSubmit}>
         <p>
           <label htmlFor="username">아이디 : </label>
           <input type="text" 
