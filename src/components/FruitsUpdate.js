@@ -38,7 +38,8 @@ function FruitsUpdate() {
   //3. 수정하기 버튼 클릭시 해당 내용 전송을 위한 함수
   const handleSubmit=(e)=>{
     e.preventDefault();
-    axios.put(`http://localhost:9070/fruits/${num}`, {
+    axios.put(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/fruits/${num}`, {
+    //axios.put(`http://localhost:9070/fruits/${num}`, {
       name:form.name, //과일명
       price:form.price, //가격
       color:form.color, //색상

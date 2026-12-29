@@ -59,8 +59,8 @@ export function AlterProvider({children}) {
     });
 
     // question자료 조회하기
-    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app`) //주소로 요청
-    //axios.get(`http://localhost:9070/question`) //주소로 요청
+    axios.get(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/api/question`) //주소로 요청
+    //axios.get(`http://localhost:9070/api/question`) //주소로 요청
     .then( //성공시 자료개수만 가져옴
       res=>setQuestionCount(res.data.length))
     .catch((err) => {

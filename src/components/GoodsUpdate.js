@@ -50,7 +50,8 @@ function GoodsUpdate() {
     e.preventDefault();
 
     //비동기로 업데이트할 내용을 백엔드서버에 전달합니다.
-    axios.put(`http://localhost:9070/goods/${g_code}`,{
+    axios.put(`https://port-0-backend2026-mkvweaew5df78f72.sel3.cloudtype.app/goods/${g_code}`,{
+    //axios.put(`http://localhost:9070/goods/${g_code}`,{
       g_name:form.g_name, //상품명
       g_cost:form.g_cost //상품가격
     })

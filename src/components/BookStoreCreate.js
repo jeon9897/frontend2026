@@ -139,7 +139,7 @@ function BookStoreCreate() {
             value={form.tel_num}
             onChange={handleChange}
             placeholder="02-1234-5678"
-            requried
+            required
           />
         </div>
         <div className="form_btn">
