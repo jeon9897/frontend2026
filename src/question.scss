@@ -110,7 +110,6 @@ a{
 /* 로그인 폼 서식 */
 .login-container {
   text-align: center;
-  margin-top: 100px;
 }
 .login-container label{
   display:none;
@@ -119,12 +118,12 @@ a{
   display: block;
   margin: 10px auto;
   padding: 10px;
-  width: 240px;
+  width: 280px;
   border: 1px solid $bgcolor4;
 }
 
 .login-button {
-  width:260px;
+  width:300px;
   padding: 10px 20px;
   background-color:$btn_bgcolor2 ;
   color: $txtColor_w;

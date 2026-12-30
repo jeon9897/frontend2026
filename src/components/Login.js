@@ -46,9 +46,8 @@ function Login() {
 
   return (
     <section>
-      <h2 className="title2">로그인 폼(form)구현</h2>
-
       <form onSubmit={handleSubmit}  className="login-container">
+        <h2 className="title2">로그인 폼(form)구현</h2>
         <p>
           <label htmlFor="username">아이디 : </label>
           <input type="text"
